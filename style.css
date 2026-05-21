@@ -42,7 +42,7 @@ body {
 .screen.active { display: block; }
 .screen.hidden { display: none; }
 
-/* Tarjetas con un diseño más limpio y pulido */
+
 .countdown-card, .card-surprise {
     background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(12px);
@@ -53,7 +53,7 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
-/* Divisor elegante en reemplazo del emoji */
+
 .elegant-divider {
     width: 40px;
     height: 1px;
@@ -89,7 +89,7 @@ h2 {
     letter-spacing: 2px;
 }
 
-/* Bloques del Temporizador Mínimalistas */
+
 .timer-container {
     display: flex;
     justify-content: center;
@@ -121,7 +121,7 @@ h2 {
     font-weight: 400;
 }
 
-/* Contenido de la Sorpresa */
+
 .header-title {
     font-family: 'Playfair Display', Georgia, serif;
     color: var(--azul-oscuro);
@@ -148,7 +148,7 @@ h2 {
     background: var(--azul-oscuro);
     color: var(--blanco);
     padding: 15px 40px;
-    border-radius: 4px; /* Bordes más rectos y elegantes */
+    border-radius: 4px; 
     text-decoration: none;
     font-weight: 600;
     font-size: 0.9rem;
@@ -163,7 +163,6 @@ h2 {
     transform: translateY(-2px);
 }
 
-/* --- ANIMACIÓN DE PÉTALOS --- */
 #canvas-petals {
     position: fixed;
     top: 0;
@@ -180,7 +179,7 @@ h2 {
     border-top-left-radius: 50%;
     border-bottom-right-radius: 50%;
     animation: fall linear infinite;
-    opacity: 0.5; /* Más sutil */
+    opacity: 0.5; 
 }
 
 @keyframes fall {
@@ -199,7 +198,7 @@ h2 {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* Responsivo */
+
 @media (max-width: 480px) {
     .timer-container { gap: 10px; }
     .time-block { min-width: 60px; }
