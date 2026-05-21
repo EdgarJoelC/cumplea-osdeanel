@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUMPLEAÑOS - 25 DE MAYO...</title>
+    <!-- Fuentes Elegantes: Playfair Display y Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="canvas-petals"></div>
+
+    <main class="landing-container">
+        
+        <!-- PANTALLA 1: CUENTA REGRESIVA -->
+        <section id="countdown-screen" class="screen active">
+            <div class="countdown-card">
+                <div class="elegant-divider"></div>
+                <h2>Falta muy poco para tu cumpleaños...</h2>
+                <p class="subtitle">Estoy preparando algo para ti jshsahjhj ❤</p>
+                
+                <div class="timer-container">
+                    <div class="time-block">
+                        <span id="days">00</span>
+                        <label>Días</label>
+                    </div>
+                    <div class="time-block">
+                        <span id="hours">00</span>
+                        <label>Horas</label>
+                    </div>
+                    <div class="time-block">
+                        <span id="minutes">00</span>
+                        <label>Minutos</label>
+                    </div>
+                    <div class="time-block">
+                        <span id="seconds">00</span>
+                        <label>Segundos</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANTALLA 2: CONTENIDO DESBLOQUEADO -->
+        <section id="surprise-screen" class="screen hidden">
+            <article class="card-surprise">
+                <div class="elegant-divider"></div>
+                <h1 class="header-title">¡Feliz <span>Cumpleaños!</span></h1>
+                
+                <div class="script-content">
+                    Un día especial para celebrar.
+                    Gracias por compartir momentos inolvidables.
+                    ¡Que todos tus deseos se cumplan hoy y siempre!
+                </div>
+                
+                <a href="#" class="btn-action">Continuar la sorpresa</a>
+            </article>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

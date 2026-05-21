@@ -1,0 +1,209 @@
+:root {
+    --azul-principal: #2A6F97;
+    --azul-oscuro: #014F86;
+    --lila-claro: #F5F5FA; 
+    --lila-acento: #D8B4F8;
+    --blanco: #FFFFFF;
+    --texto: #4A4A5A;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--lila-claro);
+    color: var(--texto);
+    overflow-x: hidden;
+    min-height: 100vh;
+    letter-spacing: 0.5px;
+}
+
+.landing-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.screen {
+    display: none;
+    width: 100%;
+    max-width: 600px;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.screen.active { display: block; }
+.screen.hidden { display: none; }
+
+/* Tarjetas con un diseño más limpio y pulido */
+.countdown-card, .card-surprise {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 50px 40px;
+    box-shadow: 0 15px 35px rgba(140, 130, 180, 0.1);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Divisor elegante en reemplazo del emoji */
+.elegant-divider {
+    width: 40px;
+    height: 1px;
+    background-color: var(--azul-principal);
+    margin: 0 auto 25px auto;
+    position: relative;
+}
+.elegant-divider::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 7px;
+    height: 7px;
+    background-color: var(--azul-principal);
+}
+
+h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--azul-oscuro);
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 0.95rem;
+    color: #8A8A9E;
+    margin-bottom: 40px;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Bloques del Temporizador Mínimalistas */
+.timer-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.time-block {
+    background: transparent;
+    padding: 10px;
+    min-width: 80px;
+}
+
+.time-block span {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: var(--azul-oscuro);
+    line-height: 1.2;
+}
+
+.time-block label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #9A98B5;
+    margin-top: 8px;
+    display: block;
+    font-weight: 400;
+}
+
+/* Contenido de la Sorpresa */
+.header-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--azul-oscuro);
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.header-title span { 
+    color: var(--azul-principal); 
+    font-style: italic;
+    font-weight: 400;
+}
+
+.script-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    white-space: pre-line;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.btn-action {
+    display: inline-block;
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 15px 40px;
+    border-radius: 4px; /* Bordes más rectos y elegantes */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: background-color 0.3s, transform 0.3s;
+    border: 1px solid var(--azul-oscuro);
+}
+.btn-action:hover {
+    background-color: transparent;
+    color: var(--azul-oscuro);
+    transform: translateY(-2px);
+}
+
+/* --- ANIMACIÓN DE PÉTALOS --- */
+#canvas-petals {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.petal {
+    position: absolute;
+    border-top-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    animation: fall linear infinite;
+    opacity: 0.5; /* Más sutil */
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        left: var(--start-x);
+    }
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+        left: var(--end-x);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+    .timer-container { gap: 10px; }
+    .time-block { min-width: 60px; }
+    .time-block span { font-size: 2rem; }
+    .countdown-card, .card-surprise { padding: 40px 20px; }
+    .header-title { font-size: 2.4rem; }
+}
