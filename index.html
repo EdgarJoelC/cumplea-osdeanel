@@ -4,61 +4,104 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CUMPLEAÑOS - 25 DE MAYO...</title>
-     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="locked">
+
+    <div class="menu-btn" id="menu-btn">☰</div>
+    <nav class="side-menu" id="side-menu">
+        <a href="#" class="close-btn" id="close-btn">×</a>
+        <a href="#">Inicio</a>
+        <a href="#">PRÓXIMAMENTE MÁS</a>
+    </nav>
 
     <div id="canvas-petals"></div>
+    <div class="fade-overlay" id="global-fade"></div>
 
     <main class="landing-container">
-        
         
         <section id="countdown-screen" class="screen active">
             <div class="countdown-card">
                 <div class="elegant-divider"></div>
                 <h2>Falta muy poco para tu cumpleaños...</h2>
                 <p class="subtitle">Estoy preparando algo para ti jshsahjhj ❤</p>
-                
                 <div class="timer-container">
-                    <div class="time-block">
-                        <span id="days">00</span>
-                        <label>Días</label>
-                    </div>
-                    <div class="time-block">
-                        <span id="hours">00</span>
-                        <label>Horas</label>
-                    </div>
-                    <div class="time-block">
-                        <span id="minutes">00</span>
-                        <label>Minutos</label>
-                    </div>
-                    <div class="time-block">
-                        <span id="seconds">00</span>
-                        <label>Segundos</label>
-                    </div>
+                    <div class="time-block"><span id="days">00</span><label>Días</label></div>
+                    <div class="time-block"><span id="hours">00</span><label>Horas</label></div>
+                    <div class="time-block"><span id="minutes">00</span><label>Minutos</label></div>
+                    <div class="time-block"><span id="seconds">00</span><label>Segundos</label></div>
                 </div>
             </div>
         </section>
 
-        
         <section id="surprise-screen" class="screen hidden">
-            <article class="card-surprise">
-                <div class="elegant-divider"></div>
-                <h1 class="header-title">¡Feliz <span>Cumpleaños!</span></h1>
-                
-                <div class="script-content">
-                    Un día especial para celebrar.
-                    Gracias por compartir momentos inolvidables.
-                    ¡Que todos tus deseos se cumplan hoy y siempre!
+            
+            <div class="hero-wrapper">
+                <div class="hero-bg" id="hero-bg"></div>
+                <div class="hero-content">
+                    <h1 class="header-title">FELIZ CUMPLEAÑOS <span></span><br></h1>
+                    <p class="hero-subtitle">QUE HOY SEA UN GRAN DIA PARA TI 🖤</p>
                 </div>
-                
-                <a href="#" class="btn-action">Continuar la sorpresa</a>
-            </article>
-        </section>
+            </div>
 
+            <div class="black-section text-split">
+                <div class="text-block">
+                    <h2 class="big-title">Esta página<br>empezará<br>desde hoy</h2>
+                </div>
+                <div class="text-paragraph">
+                    <p class="small-text">Es un día especial para celebrar. Gracias por compartir momentos inolvidables, desde hoy todo se recompilará desde aquí.</p>
+                </div>
+            </div>
+
+            <div class="black-section image-split">
+                <div class="text-content">
+                    <h2 class="big-title">Los bebis te mandan un saludo por otro<br>cumpleaños<br>feliz</h2>
+                    <p class="small-text">Este año es una página en blanco esperando ser escrita con tus risas y esa esencia tuya. Disfruta cada segundo. Estaremos para ti siempre.</p>
+                </div>
+                <div class="image-content"></div>
+            </div>
+
+            <div class="invitation-section">
+                <div class="invitation-card">
+                    <div class="glow-dot" style="top: 15%; right: 10%;"></div>
+                    <div class="glow-dot" style="bottom: 25%; left: 15%;"></div>
+                    
+                    <h2 class="invite-title">Celebración Especial</h2>
+                    <p class="invite-subtitle">POR TU CUMPLEAÑOS</p>
+                    <div class="invite-divider"></div>
+                    
+                    <div class="invite-block">
+                        <label>PARA</label>
+                        <h3>Nosotros (Tú y Yo)</h3>
+                    </div>
+                    
+                    <div class="invite-block">
+                        <label>FECHA</label>
+                        <h3>Día a elegir</h3>
+                        <p class="invite-note">(O el día cercano que mejor se te acomode)</p>
+                    </div>
+                    
+                    <div class="invite-block">
+                        <label>HORA</label>
+                        <h3>A tu elección </h3>
+                    </div>
+                    
+                    <div class="invite-block">
+                        <label>PLAN</label>
+                        <h3 class="highlight">Celebración de tu cumpleaños</h3>
+                        <p class="invite-note"></p>
+                    </div>
+                    
+                    <div class="invite-divider-small"></div>
+                    
+                    <p class="invite-quote">"Cuento los días para verte jshhashas"</p>
+                </div>
+            </div>
+
+        </section>
     </main>
 
     <script src="script.js"></script>
